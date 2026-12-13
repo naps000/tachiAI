@@ -6,15 +6,15 @@ Live: https://tachiai.vercel.app
 
 ## What is here
 
-- `index.html` – the four views: Home, Browse, Studio, Library
-- `styles.css` – design tokens and layout (phone first, bottom tab bar under 860px)
-- `app.js` – hash routing, browse filters, empty cover slots
-- `fonts/` – Dela Gothic One and Zen Kaku Gothic New, Latin subsets (SIL Open Font License 1.1)
+- `index.html` – the four views: Home, Comics, Studio, Bookmarks
+- `styles.css` – colours and layout (phone first, bottom tab bar under 900px)
+- `app.js` – hash routing, filters, placeholder cards
+- `fonts/` – Inter, Latin subset (SIL Open Font License 1.1)
 
 No build step. Open `index.html` or push to `main` and Vercel deploys it.
 
 ## Adding real series later
 
-Shelves are filled by `fillShelves()` in `app.js`, which currently draws blank cover slots. Swap it for real data when the studio can publish.
+Shelves are filled by `fillPlaceholders()` in `app.js`, which currently draws blank cards. Swap it for real data when the studio can publish.
 
 Built by [Naps000](https://github.com/naps000).

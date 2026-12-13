@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>tachiAI</title>
-  <meta name="description" content="tachiAI is a reader for comics made in its own AI studio. The shelves are empty while the studio is being built.">
-  <meta name="theme-color" content="#171C3A">
+  <meta name="description" content="tachiAI is a reader for comics made in its own AI studio.">
+  <meta name="theme-color" content="#0E0E11">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,17 +13,18 @@
 
   <header class="top">
     <div class="wrap top-row">
-      <a class="logo" href="#/" aria-label="tachiAI home">
-        <span class="seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5v3M5 8h14M8.5 11.5l1.5 6M15.5 11.5 14 17.5M3.5 20h17"/></svg></span>
-        <span class="logo-word">tachiAI</span>
-      </a>
+      <a class="logo" href="#/" aria-label="tachiAI home">tachi<span>AI</span></a>
       <nav class="top-nav" aria-label="Main">
         <a href="#/" data-nav="home">Home</a>
-        <a href="#/browse" data-nav="browse">Browse</a>
+        <a href="#/comics" data-nav="comics">Comics</a>
         <a href="#/studio" data-nav="studio">Studio</a>
-        <a href="#/library" data-nav="library">Library</a>
+        <a href="#/bookmarks" data-nav="bookmarks">Bookmarks</a>
       </nav>
-      <a class="icon-btn" href="#/browse" data-focus-search aria-label="Search series">
+      <form class="search top-search" role="search" data-search>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <input type="search" placeholder="Search comics" aria-label="Search comics" autocomplete="off">
+      </form>
+      <a class="icon-btn" href="#/comics" data-focus-search aria-label="Search comics">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
       </a>
     </div>
@@ -33,110 +34,114 @@
 
     <!-- Home -->
     <section data-view="home">
-      <div class="page">
-        <div class="panel panel-lead">
-          <h1>Empty shelves. The studio opens first.</h1>
-          <p>tachiAI is a reader for comics made in its own AI studio. Nothing is published yet.</p>
-          <a class="btn" href="#/studio">See the studio</a>
+      <h1 class="sr">tachiAI</h1>
+
+      <div class="hero">
+        <div class="hero-text">
+          <span class="badge">Featured</span>
+          <h2>No featured series yet</h2>
+          <p>Comics made in tachiAI Studio will be featured here once the first one is published.</p>
+          <a class="btn" href="#/studio">Go to Studio</a>
         </div>
-        <div class="panel panel-bubble" aria-hidden="true"><span class="bubble"></span></div>
-        <div class="panel panel-lines" aria-hidden="true"></div>
-        <div class="panel panel-tone" aria-hidden="true"></div>
+        <div class="cover hero-cover" aria-hidden="true"></div>
+        <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
       </div>
 
-      <section class="block" aria-labelledby="h-latest">
-        <div class="block-head">
-          <h2 id="h-latest">Latest updates</h2>
-          <a href="#/browse">Browse all</a>
-        </div>
-        <div class="shelf" data-slots="6" aria-hidden="true"></div>
-        <p class="note">No chapters yet. New releases will land on this shelf.</p>
+      <section class="block" aria-labelledby="h-today">
+        <div class="block-head"><h2 id="h-today">Popular today</h2></div>
+        <div class="row" data-cards="8" aria-hidden="true"></div>
       </section>
 
-      <section class="block" aria-labelledby="h-popular">
-        <div class="block-head">
-          <h2 id="h-popular">Popular</h2>
+      <div class="cols">
+        <section class="block" aria-labelledby="h-latest">
+          <div class="block-head">
+            <h2 id="h-latest">Latest updates</h2>
+            <a class="more" href="#/comics">View all</a>
+          </div>
+          <div class="updates" data-updates="6" aria-hidden="true"></div>
+          <p class="note">No chapters have been published yet.</p>
+        </section>
+
+        <aside class="block side" aria-labelledby="h-popular">
+          <div class="block-head"><h2 id="h-popular">Popular</h2></div>
           <div class="seg" role="group" aria-label="Ranking period">
             <button type="button" aria-pressed="true">Weekly</button>
             <button type="button" aria-pressed="false">Monthly</button>
             <button type="button" aria-pressed="false">All time</button>
           </div>
-        </div>
-        <ol class="rank" aria-hidden="true">
-          <li><span class="slot mini t1 p1"></span><span class="rule"></span></li>
-          <li><span class="slot mini t2 p4"></span><span class="rule"></span></li>
-          <li><span class="slot mini t3 p2"></span><span class="rule"></span></li>
-          <li><span class="slot mini t4 p3"></span><span class="rule"></span></li>
-          <li><span class="slot mini t1 p4"></span><span class="rule"></span></li>
-        </ol>
-        <p class="note">Rankings start when the first series has readers.</p>
-      </section>
-
-      <section class="block" aria-labelledby="h-genres">
-        <div class="block-head"><h2 id="h-genres">Genres</h2></div>
-        <div class="chips" data-genre-links></div>
-      </section>
+          <ol class="rank" data-rank="7" aria-hidden="true"></ol>
+          <p class="note">Rankings start when the first series has readers.</p>
+        </aside>
+      </div>
     </section>
 
-    <!-- Browse -->
-    <section data-view="browse" hidden>
-      <h1 class="view-title">Browse</h1>
-      <label class="search">
-        <span class="sr">Search series</span>
+    <!-- Comics -->
+    <section data-view="comics" hidden>
+      <div class="block-head first"><h1>Comics</h1><span class="count" id="count" aria-live="polite">0 series</span></div>
+
+      <form class="search" role="search" onsubmit="return false">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
-        <input id="q" type="search" placeholder="Search by title or creator" autocomplete="off">
-      </label>
+        <input id="q" type="search" placeholder="Search comics" aria-label="Search comics" autocomplete="off">
+      </form>
 
       <div class="filters">
-        <fieldset data-filter="genre"><legend>Genre</legend><div class="chips"></div></fieldset>
-        <fieldset data-filter="status"><legend>Status</legend><div class="chips"></div></fieldset>
-        <fieldset data-filter="format"><legend>Format</legend><div class="chips"></div></fieldset>
-        <fieldset data-filter="sort"><legend>Sort by</legend><div class="chips"></div></fieldset>
+        <label>Genre<select data-filter="genre"></select></label>
+        <label>Status<select data-filter="status"></select></label>
+        <label>Type<select data-filter="type"></select></label>
+        <label>Order by<select data-filter="order"></select></label>
       </div>
 
-      <p class="count" aria-live="polite"><strong>0 series</strong> <span id="count-detail"></span></p>
-      <div class="shelf" data-slots="12" aria-hidden="true"></div>
-      <p class="note">Nothing to show yet. Series made in the studio will appear here.</p>
+      <div class="grid" data-cards="12" aria-hidden="true"></div>
+      <p class="note center" id="grid-note">No series yet. Comics made in the Studio will show up here.</p>
+
+      <nav class="pager" aria-label="Pages">
+        <button type="button" disabled>Previous</button>
+        <span>Page 1</span>
+        <button type="button" disabled>Next</button>
+      </nav>
     </section>
 
     <!-- Studio -->
     <section data-view="studio" hidden>
-      <h1 class="view-title">Studio</h1>
-      <p class="lede">The studio is being built. It is where series will be written, drawn and published with AI.</p>
+      <div class="block-head first"><h1>Studio</h1></div>
+      <div class="hero studio">
+        <div class="hero-text">
+          <span class="badge">Coming soon</span>
+          <h2>Make comics with AI</h2>
+          <p>The Studio is being built. You will write, draw and publish your series here.</p>
+        </div>
+      </div>
 
       <section class="block" aria-labelledby="h-yours">
         <div class="block-head"><h2 id="h-yours">Your series</h2></div>
-        <div class="shelf">
-          <div class="slot new" role="img" aria-label="New series, not available yet">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-            <span>New series</span>
-            <small>Not open yet</small>
+        <div class="grid">
+          <div class="card">
+            <div class="cover new" role="img" aria-label="New series, not available yet">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              <span>New series</span>
+            </div>
           </div>
         </div>
-        <p class="note">You have no series. You will be able to start one here once the studio opens.</p>
+        <p class="note">You have no series yet.</p>
       </section>
     </section>
 
-    <!-- Library -->
-    <section data-view="library" hidden>
-      <h1 class="view-title">Library</h1>
-      <div class="seg wide" role="group" aria-label="Library section">
-        <button type="button" aria-pressed="true">Bookmarks</button>
-        <button type="button" aria-pressed="false">History</button>
-      </div>
+    <!-- Bookmarks -->
+    <section data-view="bookmarks" hidden>
+      <div class="block-head first"><h1>Bookmarks</h1></div>
       <div class="empty">
-        <div class="slot t3 p1" aria-hidden="true"></div>
-        <h2 data-lib-title>No bookmarks yet</h2>
-        <p data-lib-text>Series you bookmark will be kept here.</p>
-        <a class="btn ghost" href="#/browse">Browse series</a>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+        <h2>No bookmarks yet</h2>
+        <p>Series you bookmark will be saved here.</p>
+        <a class="btn" href="#/comics">Browse comics</a>
       </div>
     </section>
   </main>
 
   <footer class="foot">
     <div class="wrap foot-row">
-      <p><span class="seal small" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5v3M5 8h14M8.5 11.5l1.5 6M15.5 11.5 14 17.5M3.5 20h17"/></svg></span> Tachiyomi: reading on your feet at the bookshop shelf.</p>
-      <p>© 2026 tachiAI. Built by <a href="https://github.com/naps000">Naps000</a>. <a href="https://github.com/naps000/tachiAI">Source on GitHub</a></p>
+      <a class="logo" href="#/">tachi<span>AI</span></a>
+      <p>© 2026 tachiAI. Built by <a href="https://github.com/naps000">Naps000</a>. <a href="https://github.com/naps000/tachiAI">GitHub</a></p>
     </div>
   </footer>
 
@@ -144,14 +149,14 @@
     <a href="#/" data-nav="home">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Home
     </a>
-    <a href="#/browse" data-nav="browse">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg>Browse
+    <a href="#/comics" data-nav="comics">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Comics
     </a>
     <a href="#/studio" data-nav="studio">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg>Studio
     </a>
-    <a href="#/library" data-nav="library">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>Library
+    <a href="#/bookmarks" data-nav="bookmarks">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>Bookmarks
     </a>
   </nav>
 

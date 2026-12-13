@@ -1,82 +1,65 @@
-// tachiAI shell: hash routing, filter state and empty shelves.
-// No series data exists yet; when the studio ships, render real covers in fillShelves().
+// tachiAI shell: hash routing, filters and placeholder shelves.
+// There is no series data yet. When the Studio can publish, replace the
+// placeholder builders in fillPlaceholders() with real cards.
 
-const VIEWS = ['home', 'browse', 'studio', 'library'];
-const TITLES = { home: 'tachiAI', browse: 'Browse – tachiAI', studio: 'Studio – tachiAI', library: 'Library – tachiAI' };
+const VIEWS = ['home', 'comics', 'studio', 'bookmarks'];
+const TITLES = { home: 'tachiAI', comics: 'Comics – tachiAI', studio: 'Studio – tachiAI', bookmarks: 'Bookmarks – tachiAI' };
 
 const FILTERS = {
   genre: ['All', 'Action', 'Adventure', 'Comedy', 'Drama', 'Fantasy', 'Horror', 'Mystery', 'Romance', 'Sci-fi', 'Slice of life', 'Sports'],
-  status: ['All', 'Ongoing', 'Completed', 'On hiatus'],
-  format: ['All', 'Vertical scroll', 'Paged'],
-  sort: ['Latest update', 'Most popular', 'Top rated', 'A to Z'],
+  status: ['All', 'Ongoing', 'Completed', 'Hiatus'],
+  type: ['All', 'Manga', 'Manhwa', 'Manhua'],
+  order: ['Latest update', 'Popular', 'Rating', 'A to Z'],
 };
-const state = { genre: 'All', status: 'All', format: 'All', sort: 'Latest update' };
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const WIDTHS = ['w80', 'w60', 'w70', 'w50'];
 
-function fillShelves() {
-  $$('[data-slots]').forEach((shelf) => {
-    const n = Number(shelf.dataset.slots);
-    for (let i = 0; i < n; i++) {
-      const el = document.createElement('span');
-      // step tints and patterns at different rates so neighbours differ
-      el.className = `slot t${(i % 4) + 1} p${((i * 3 + 1) % 4) + 1}`;
-      shelf.append(el);
+function fillPlaceholders() {
+  $$('[data-cards]').forEach((box) => {
+    for (let i = 0; i < Number(box.dataset.cards); i++) {
+      box.insertAdjacentHTML('beforeend',
+        `<div class="card"><span class="cover"></span><span class="ln t ${WIDTHS[i % 4]}"></span><span class="ln w40"></span></div>`);
+    }
+  });
+  $$('[data-updates]').forEach((box) => {
+    const ch = '<span class="ch"><span class="ln w40"></span><span class="ln w20"></span></span>';
+    for (let i = 0; i < Number(box.dataset.updates); i++) {
+      box.insertAdjacentHTML('beforeend',
+        `<div class="upd"><span class="cover"></span><div class="upd-body"><span class="ln t ${WIDTHS[i % 4]}"></span>${ch}${ch}${ch}</div></div>`);
+    }
+  });
+  $$('[data-rank]').forEach((box) => {
+    for (let i = 0; i < Number(box.dataset.rank); i++) {
+      box.insertAdjacentHTML('beforeend',
+        `<li><span class="cover"></span><span class="rank-body"><span class="ln t ${WIDTHS[i % 4]}"></span><span class="ln w40"></span></span></li>`);
     }
   });
 }
 
 function buildFilters() {
   for (const [key, options] of Object.entries(FILTERS)) {
-    const box = $(`[data-filter="${key}"] .chips`);
-    options.forEach((label) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'chip';
-      b.textContent = label;
-      b.addEventListener('click', () => { state[key] = label; syncFilters(); });
-      box.append(b);
-    });
+    const sel = $(`[data-filter="${key}"]`);
+    options.forEach((label) => sel.add(new Option(label, label)));
+    sel.addEventListener('change', syncCount);
   }
-  const links = $('[data-genre-links]');
-  FILTERS.genre.slice(1).forEach((g) => {
-    const a = document.createElement('a');
-    a.className = 'chip';
-    a.href = `#/browse?genre=${encodeURIComponent(g)}`;
-    a.textContent = g;
-    links.append(a);
-  });
-  $('#q').addEventListener('input', syncFilters);
+  $('#q').addEventListener('input', syncCount);
 }
 
-function syncFilters() {
-  for (const key of Object.keys(FILTERS)) {
-    $$(`[data-filter="${key}"] .chip`).forEach((b) => {
-      const on = b.textContent === state[key];
-      b.setAttribute('aria-pressed', String(on));
-      // keep the chosen chip visible in the horizontally scrolling row on phones
-      if (on && b.offsetParent) b.parentElement.scrollLeft = Math.max(0, b.offsetLeft - b.parentElement.offsetLeft - 16);
-    });
-  }
-  const parts = [];
-  const q = $('#q').value.trim();
-  if (q) parts.push(`matching "${q}"`);
-  ['genre', 'status', 'format'].forEach((k) => { if (state[k] !== 'All') parts.push(state[k].toLowerCase()); });
-  $('#count-detail').textContent = parts.length ? `for ${parts.join(', ')}` : '';
+function syncCount() {
+  const filtered = $('#q').value.trim() || ['genre', 'status', 'type'].some((k) => $(`[data-filter="${k}"]`).value !== 'All');
+  $('#count').textContent = filtered ? '0 results' : '0 series';
+  $('#grid-note').textContent = filtered
+    ? 'No series match these filters.'
+    : 'No series yet. Comics made in the Studio will show up here.';
 }
 
 function segments() {
   $$('.seg').forEach((seg) => {
     seg.addEventListener('click', (e) => {
       const btn = e.target.closest('button');
-      if (!btn) return;
-      $$('button', seg).forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-      if (seg.classList.contains('wide')) {
-        const history = btn.textContent === 'History';
-        $('[data-lib-title]').textContent = history ? 'No reading history yet' : 'No bookmarks yet';
-        $('[data-lib-text]').textContent = history ? 'Chapters you read will be listed here.' : 'Series you bookmark will be kept here.';
-      }
+      if (btn) $$('button', seg).forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
     });
   });
 }
@@ -84,33 +67,36 @@ function segments() {
 let focusSearch = false;
 
 function route() {
-  const [path, query = ''] = location.hash.replace(/^#\/?/, '').split('?');
+  const path = location.hash.replace(/^#\/?/, '').split('?')[0];
   const view = VIEWS.includes(path) ? path : 'home';
-
-  if (view === 'browse') {
-    const genre = new URLSearchParams(query).get('genre');
-    if (genre && FILTERS.genre.includes(genre)) state.genre = genre;
-  }
-
   $$('[data-view]').forEach((s) => { s.hidden = s.dataset.view !== view; });
-  if (view === 'browse') syncFilters();
   $$('[data-nav]').forEach((a) => {
     if (a.dataset.nav === view) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   });
   document.title = TITLES[view];
   window.scrollTo(0, 0);
-
-  if (view === 'browse' && focusSearch) $('#q').focus();
+  if (view === 'comics' && focusSearch) $('#q').focus();
   focusSearch = false;
 }
 
-fillShelves();
+fillPlaceholders();
 buildFilters();
 segments();
+
+// Header search (desktop) sends the query to the Comics page.
+$('[data-search]').addEventListener('submit', (e) => {
+  e.preventDefault();
+  $('#q').value = e.target.querySelector('input').value;
+  syncCount();
+  focusSearch = true;
+  if (location.hash === '#/comics') route(); else location.hash = '#/comics';
+});
+// Search icon (phones) opens Comics with the search box focused.
 $('[data-focus-search]').addEventListener('click', () => {
   focusSearch = true;
-  if (location.hash.startsWith('#/browse')) $('#q').focus();
+  if (location.hash === '#/comics') $('#q').focus();
 });
+
 window.addEventListener('hashchange', route);
 route();
