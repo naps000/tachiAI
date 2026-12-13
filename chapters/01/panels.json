@@ -583,7 +583,7 @@
           "type": "sfx",
           "text": "crunch… crunch…",
           "anchor": "overlay",
-          "x": 20,
+          "x": 30,
           "y": 80,
           "speakerId": null
         }
