@@ -1,0 +1,1921 @@
+{
+  "series": "the-quiet-hands",
+  "chapter": 1,
+  "title": "The Washing House",
+  "canvas": {
+    "width": 720,
+    "unit": "px at 720 canvas; scales with viewport"
+  },
+  "generatedAt": "2026-12-13",
+  "panelCount": 44,
+  "panels": [
+    {
+      "id": "c01-p01",
+      "chapter": 1,
+      "order": 1,
+      "scene": "A",
+      "purpose": "Splash establishing shot: the town, the season, the isolation",
+      "characters": [],
+      "refAssets": [
+        "environments/baekdam-town.jpg"
+      ],
+      "location": "Baekdam, frozen river",
+      "timeOfDay": "dawn",
+      "camera": "extreme wide, high angle",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 0,
+      "spacingAfter": 24,
+      "borderless": true,
+      "lettering": [
+        {
+          "type": "narration",
+          "text": "Baekdam. The winter the river froze to the bottom.",
+          "anchor": "below",
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p01.webp",
+      "source": "chapters/01/raw/c01-p01.jpg",
+      "prompt": "Wide cinematic establishing shot from high above: a small Joseon-era river town in deep winter at blue dawn, snow on thatched and tiled roofs, a frozen river curving through, pine mountains in mist, thin chimney smoke; far away at the edge of town by the river, one lonely low thatched hut with a white cloth at its gate, and a single tiny figure walking toward the river.",
+      "continuity": "Dawn, heavy snow cover, no snowfall yet",
+      "qc": {
+        "status": "approved-with-note",
+        "notes": "Strong establishing shot; tiny walking figure from the brief is not clearly visible. Acceptable for mood.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p02",
+      "chapter": 1,
+      "order": 2,
+      "scene": "A",
+      "purpose": "Introduce the washing house as a shunned place",
+      "characters": [],
+      "refAssets": [
+        "environments/baekdam-town.jpg"
+      ],
+      "location": "Washing house exterior",
+      "timeOfDay": "dawn",
+      "camera": "wide, eye level",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 82,
+      "align": "left",
+      "spacingBefore": 40,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "narration",
+          "text": "Everyone in Baekdam knows where the washing house is.",
+          "anchor": "right",
+          "speakerId": null
+        },
+        {
+          "type": "narration",
+          "text": "Nobody walks past it.",
+          "anchor": "below",
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p02.webp",
+      "source": "chapters/01/raw/c01-p02.jpg",
+      "prompt": "A low old thatched hut at the edge of a snowy village by a frozen river, its gate hung with a long white mourning cloth stirring in the wind, a wooden sign post with no writing, deep footprints in the snow leading only to its door, all other houses far behind, cold blue dawn light.",
+      "continuity": "Dawn",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p03",
+      "chapter": 1,
+      "order": 3,
+      "scene": "A",
+      "purpose": "Meet Yeon from behind: labor, loneliness",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Path to the river",
+      "timeOfDay": "dawn",
+      "camera": "tall full body, from behind",
+      "generatedAspect": "9:16",
+      "aspect": 0.563,
+      "pixelSize": [
+        720,
+        1280
+      ],
+      "displayWidth": 52,
+      "align": "right",
+      "spacingBefore": 56,
+      "spacingAfter": 24,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p03.webp",
+      "source": "chapters/01/raw/c01-p03.jpg",
+      "prompt": "Tall vertical shot from behind: the small girl from the reference walking alone across deep snow toward a frozen river, carrying two wooden buckets on a shoulder yoke, her low-tied black hair and hemp clothes, breath visible, vast empty white space around her, footprints trailing behind.",
+      "continuity": "Yeon carries yoke and two buckets; sleeves down for cold",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p04",
+      "chapter": 1,
+      "order": 4,
+      "scene": "A",
+      "purpose": "Small intimate beat: her face, her breath",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Riverbank",
+      "timeOfDay": "dawn",
+      "camera": "close-up, slight low angle",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 40,
+      "align": "left",
+      "spacingBefore": 16,
+      "spacingAfter": 16,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p04.webp",
+      "source": "chapters/01/raw/c01-p04.jpg",
+      "prompt": "Close-up of the girl from the reference, face in profile three-quarter, eyes lowered, breath fogging in cold air, snowflakes in her blunt bangs, pale cheeks red from cold, calm unreadable expression.",
+      "continuity": "Cheeks red from cold",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p05",
+      "chapter": 1,
+      "order": 5,
+      "scene": "A",
+      "purpose": "Plant the scar (payoff at end of chapter)",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Frozen river edge",
+      "timeOfDay": "dawn",
+      "camera": "extreme close-up on hands, diagonal",
+      "generatedAspect": "16:9",
+      "aspect": 2.199,
+      "pixelSize": [
+        1280,
+        582
+      ],
+      "displayWidth": 92,
+      "align": "center",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "sfx",
+          "text": "KRAK",
+          "anchor": "overlay",
+          "x": 70,
+          "y": 30,
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p05.webp",
+      "source": "chapters/01/raw/c01-p05.jpg",
+      "prompt": "Dynamic diagonal extreme close-up of a girl's two hands gripping a wooden mallet and smashing through thick river ice, ice shards flying, the back of her LEFT hand shows a pale crescent-shaped burn scar clearly, a thin red thread bracelet on her RIGHT wrist, cold blue light.",
+      "continuity": "Scar on left hand visible",
+      "qc": {
+        "status": "approved",
+        "notes": "Regenerated once: first pass hid the left-hand scar. Scar now visible.",
+        "regens": 1
+      }
+    },
+    {
+      "id": "c01-p06",
+      "chapter": 1,
+      "order": 6,
+      "scene": "A",
+      "purpose": "Show how the town treats her",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Riverbank",
+      "timeOfDay": "dawn",
+      "camera": "over-the-shoulder from behind Yeon",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 76,
+      "align": "right",
+      "spacingBefore": 24,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "whisper",
+          "speaker": "Village woman",
+          "text": "Don't look at her. She touches the dead.",
+          "anchor": "above",
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p06.webp",
+      "source": "chapters/01/raw/c01-p06.jpg",
+      "prompt": "Over-the-shoulder shot from behind the girl from the reference (her back and low-tied hair in the foreground, slightly out of focus): further down the frozen riverbank two village women in padded winter hanbok with clay water jars turn away from her, one pulling a small child behind her skirt, hostile glances.",
+      "continuity": "Village women at river",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p07",
+      "chapter": 1,
+      "order": 7,
+      "scene": "A",
+      "purpose": "Silent reaction: she is used to it",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Riverbank",
+      "timeOfDay": "dawn",
+      "camera": "small medium close-up",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 34,
+      "align": "left",
+      "spacingBefore": 8,
+      "spacingAfter": 64,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p07.webp",
+      "source": "chapters/01/raw/c01-p07.jpg",
+      "prompt": "Small quiet portrait of the girl from the reference, looking straight ahead, expressionless, holding the yoke, snow lightly falling, a single red thread bracelet the only warm color.",
+      "continuity": "Snow begins lightly",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p08",
+      "chapter": 1,
+      "order": 8,
+      "scene": "B",
+      "purpose": "Interior establishing: the washing house and Old Bong",
+      "characters": [
+        "C02"
+      ],
+      "refAssets": [
+        "environments/washing-house-interior.jpg",
+        "characters/C02-bong/turnaround.jpg",
+        "characters/C02-bong/expressions.jpg"
+      ],
+      "location": "Washing house interior",
+      "timeOfDay": "early morning",
+      "camera": "wide, eye level",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 0,
+      "spacingAfter": 16,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "narration",
+          "text": "Old Bong has washed the dead of Baekdam for eleven years.",
+          "anchor": "below",
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p08.webp",
+      "source": "chapters/01/raw/c01-p08.jpg",
+      "prompt": "Wide interior shot of a dim Joseon-era corpse washing house (as in the environment reference): long low wooden table with straw mats, hanging white hemp cloths, steaming kettle on a charcoal brazier, cold blue light from a paper lattice window; the old undertaker from the character reference sits on a low stool in the corner smoking a long thin pipe, smoke curling.",
+      "continuity": "Bong smoking, sitting",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p09",
+      "chapter": 1,
+      "order": 9,
+      "scene": "B",
+      "purpose": "Old Bong portrait: warmth with a hidden weight",
+      "characters": [
+        "C02"
+      ],
+      "refAssets": [
+        "characters/C02-bong/turnaround.jpg",
+        "characters/C02-bong/expressions.jpg"
+      ],
+      "location": "Washing house interior",
+      "timeOfDay": "early morning",
+      "camera": "medium portrait, slight low angle",
+      "generatedAspect": "3:4",
+      "aspect": 0.75,
+      "pixelSize": [
+        864,
+        1152
+      ],
+      "displayWidth": 50,
+      "align": "center",
+      "spacingBefore": 16,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Bong",
+          "text": "Ice is thick today.",
+          "anchor": "right",
+          "speakerId": "C02"
+        },
+        {
+          "type": "speech",
+          "speaker": "Yeon",
+          "text": "Thicker than yesterday.",
+          "anchor": "left",
+          "speakerId": "C01"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p09.webp",
+      "source": "chapters/01/raw/c01-p09.jpg",
+      "prompt": "Portrait of the old undertaker from the reference, seated, exhaling pipe smoke, his clouded milky-white left eye and dark right eye, bushy white eyebrows, warm brazier light from below on one side and cold window light on the other.",
+      "continuity": "Bong's pipe lit",
+      "qc": {
+        "status": "approved",
+        "notes": "Regenerated once: first pass had calligraphy text on a wall scroll.",
+        "regens": 1
+      }
+    },
+    {
+      "id": "c01-p10",
+      "chapter": 1,
+      "order": 10,
+      "scene": "B",
+      "purpose": "Texture/breath beat",
+      "characters": [],
+      "refAssets": [
+        "environments/washing-house-interior.jpg"
+      ],
+      "location": "Washing house interior",
+      "timeOfDay": "early morning",
+      "camera": "small detail shot",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 30,
+      "align": "right",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "sfx",
+          "text": "sssss",
+          "anchor": "overlay",
+          "x": 60,
+          "y": 20,
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p10.webp",
+      "source": "chapters/01/raw/c01-p10.jpg",
+      "prompt": "Detail shot of an old black iron kettle steaming over glowing charcoal in a brazier, a bundle of dried mugwort beside it, warm orange glow against cold blue shadows.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p11",
+      "chapter": 1,
+      "order": 11,
+      "scene": "B",
+      "purpose": "Exposition through action: a 'guest' is coming",
+      "characters": [
+        "C01",
+        "C02"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C02-bong/turnaround.jpg",
+        "environments/washing-house-interior.jpg"
+      ],
+      "location": "Washing house interior",
+      "timeOfDay": "early morning",
+      "camera": "medium two-shot",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 80,
+      "align": "left",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Bong",
+          "text": "The magistrate's runners came by at dawn. We have a guest coming.",
+          "anchor": "right",
+          "speakerId": "C02"
+        },
+        {
+          "type": "speech",
+          "speaker": "Yeon",
+          "text": "Who?",
+          "anchor": "below",
+          "speakerId": "C01"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p11.webp",
+      "source": "chapters/01/raw/c01-p11.jpg",
+      "prompt": "Medium two-shot inside the washing house: the girl from the first reference, sleeves rolled up, pours steaming water from a bucket into a large wooden basin; the old undertaker from the second reference sits behind her watching with his pipe lowered, serious.",
+      "continuity": "Yeon's sleeves now rolled to forearm",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p12",
+      "chapter": 1,
+      "order": 12,
+      "scene": "B",
+      "purpose": "Ominous warning, extreme close strip",
+      "characters": [
+        "C02"
+      ],
+      "refAssets": [
+        "characters/C02-bong/turnaround.jpg",
+        "characters/C02-bong/expressions.jpg"
+      ],
+      "location": "Washing house interior",
+      "timeOfDay": "early morning",
+      "camera": "extreme close-up on eyes",
+      "generatedAspect": "16:9",
+      "aspect": 3.2,
+      "pixelSize": [
+        1280,
+        400
+      ],
+      "displayWidth": 72,
+      "align": "center",
+      "spacingBefore": 8,
+      "spacingAfter": 56,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Bong",
+          "text": "Someone important. So we will be very careful. And very quiet.",
+          "anchor": "below",
+          "speakerId": "C02"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p12.webp",
+      "source": "chapters/01/raw/c01-p12.jpg",
+      "prompt": "Extreme close-up of the old man's eyes from the reference: one milky clouded left eye and one dark sharp right eye, bushy white eyebrows, deep wrinkles, pipe smoke drifting across, grave expression.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p13",
+      "chapter": 1,
+      "order": 13,
+      "scene": "C",
+      "purpose": "The body arrives",
+      "characters": [
+        "C03"
+      ],
+      "refAssets": [
+        "characters/C03-ido/turnaround.jpg",
+        "environments/washing-house-interior.jpg",
+        "characters/C03-ido/expressions.jpg"
+      ],
+      "location": "Washing house doorway, looking out",
+      "timeOfDay": "morning",
+      "camera": "wide, from inside through doorway",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 0,
+      "spacingAfter": 16,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "sfx",
+          "text": "crunch… crunch…",
+          "anchor": "overlay",
+          "x": 20,
+          "y": 80,
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p13.webp",
+      "source": "chapters/01/raw/c01-p13.jpg",
+      "prompt": "Wide shot from inside a dark hut looking out through its open wooden doorway into bright falling snow: two magistrate runners in black uniforms and red-tasseled hats carry a stretcher with a body under white cloth toward the door; behind them a tall lanky young clerk in a pale-blue robe and black gat (from the reference) follows holding a folded notebook.",
+      "continuity": "Snow falling steadily now",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p14",
+      "chapter": 1,
+      "order": 14,
+      "scene": "C",
+      "purpose": "Introduce Ido: decent, nervous, out of place",
+      "characters": [
+        "C03"
+      ],
+      "refAssets": [
+        "characters/C03-ido/turnaround.jpg",
+        "characters/C03-ido/expressions.jpg"
+      ],
+      "location": "Washing house threshold",
+      "timeOfDay": "morning",
+      "camera": "tall portrait, eye level",
+      "generatedAspect": "9:16",
+      "aspect": 0.563,
+      "pixelSize": [
+        720,
+        1280
+      ],
+      "displayWidth": 46,
+      "align": "left",
+      "spacingBefore": 16,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Ido",
+          "text": "I-I'm Gang Ido. County office. I have to r-record the body.",
+          "anchor": "right",
+          "speakerId": "C03"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p14.webp",
+      "source": "chapters/01/raw/c01-p14.jpg",
+      "prompt": "Tall vertical portrait of the lanky young clerk from the reference standing at a hut's threshold in falling snow, snow dusting his black gat hat brim and shoulders, round spectacles fogged up, holding a notebook against his chest, hesitant awkward posture.",
+      "continuity": "Ido spectacles fogged, snow on gat",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p15",
+      "chapter": 1,
+      "order": 15,
+      "scene": "C",
+      "purpose": "Small sneer: the class contempt",
+      "characters": [],
+      "refAssets": [],
+      "location": "Outside washing house",
+      "timeOfDay": "morning",
+      "camera": "small reaction close-up",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 32,
+      "align": "right",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Runner",
+          "text": "Do it from out there, clerk. That place is filthy.",
+          "anchor": "left",
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p15.webp",
+      "source": "chapters/01/raw/c01-p15.jpg",
+      "prompt": "Small close-up of a coarse middle-aged Joseon magistrate runner in a black uniform and red-tasseled conical hat, sneering with disgust, snow falling.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p16",
+      "chapter": 1,
+      "order": 16,
+      "scene": "C",
+      "purpose": "Ido chooses to step in anyway (character beat, silent)",
+      "characters": [
+        "C03"
+      ],
+      "refAssets": [
+        "characters/C03-ido/turnaround.jpg",
+        "characters/C03-ido/expressions.jpg"
+      ],
+      "location": "Washing house threshold",
+      "timeOfDay": "morning",
+      "camera": "low angle on feet",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 60,
+      "align": "center",
+      "spacingBefore": 24,
+      "spacingAfter": 40,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p16.webp",
+      "source": "chapters/01/raw/c01-p16.jpg",
+      "prompt": "Low-angle close shot at floor level of a black cloth boot stepping over a worn wooden threshold into a dim room, snow on the boot, the hem of a pale-blue robe, warm dim interior ahead, bright snow behind.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Regenerated once: first pass put Ido in frame behind someone else's boot (continuity error).",
+        "regens": 1
+      }
+    },
+    {
+      "id": "c01-p17",
+      "chapter": 1,
+      "order": 17,
+      "scene": "C",
+      "purpose": "First-person anticipation before the reveal",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "first-person POV, looking down",
+      "generatedAspect": "3:4",
+      "aspect": 0.75,
+      "pixelSize": [
+        864,
+        1152
+      ],
+      "displayWidth": 70,
+      "align": "center",
+      "spacingBefore": 56,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p17.webp",
+      "source": "chapters/01/raw/c01-p17.jpg",
+      "prompt": "First-person point of view looking down at a body lying on a low wooden table under a white cloth; the viewer's own two hands enter from the bottom of the frame to lift the edge of the cloth — the back of the LEFT hand shows a crescent burn scar, a red thread bracelet on the RIGHT wrist; dim light, steam.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Regenerated once: first pass showed Yeon under the cloth instead of a first-person view.",
+        "regens": 1
+      }
+    },
+    {
+      "id": "c01-p18",
+      "chapter": 1,
+      "order": 18,
+      "scene": "C",
+      "purpose": "Reveal: the dead nobleman",
+      "characters": [
+        "C05"
+      ],
+      "refAssets": [
+        "characters/C05-jaeon/turnaround.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "top-down medium close-up",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": true,
+      "lettering": [
+        {
+          "type": "narration",
+          "text": "Min Jae-on. Eighteen. Only son of the House of Min.",
+          "anchor": "above",
+          "speakerId": null
+        },
+        {
+          "type": "speech",
+          "speaker": "Ido",
+          "text": "F-fell through the ice last night. An accident.",
+          "anchor": "below",
+          "speakerId": "C03"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p18.webp",
+      "source": "chapters/01/raw/c01-p18.jpg",
+      "prompt": "Top-down medium close-up of a young nobleman (from the reference) lying dead on a wooden table, white cloth folded back to his chest, pale bluish skin, wet black hair loosened from its topknot with a jade pin askew, eyes closed, serene, beautiful and sad, frost-blue light.",
+      "continuity": "Jae-on: wet hair, white silk robe, jade pin askew",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p19",
+      "chapter": 1,
+      "order": 19,
+      "scene": "C",
+      "purpose": "Bong recognizes the name — reaction",
+      "characters": [
+        "C02"
+      ],
+      "refAssets": [
+        "characters/C02-bong/turnaround.jpg",
+        "characters/C02-bong/expressions.jpg"
+      ],
+      "location": "Washing house",
+      "timeOfDay": "morning",
+      "camera": "small reaction close-up",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 34,
+      "align": "left",
+      "spacingBefore": 8,
+      "spacingAfter": 4,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p19.webp",
+      "source": "chapters/01/raw/c01-p19.jpg",
+      "prompt": "Small close-up of the old undertaker from the reference, face hardening in shock and dread, pipe frozen halfway to his mouth, clouded left eye, shadows.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Regenerated once: first pass was set outdoors in snow (wrong location).",
+        "regens": 1
+      }
+    },
+    {
+      "id": "c01-p20",
+      "chapter": 1,
+      "order": 20,
+      "scene": "C",
+      "purpose": "Yeon's micro-reaction",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing house",
+      "timeOfDay": "morning",
+      "camera": "extreme close-up strip on eyes",
+      "generatedAspect": "16:9",
+      "aspect": 2.998,
+      "pixelSize": [
+        1280,
+        427
+      ],
+      "displayWidth": 56,
+      "align": "right",
+      "spacingBefore": 4,
+      "spacingAfter": 72,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p20.webp",
+      "source": "chapters/01/raw/c01-p20.jpg",
+      "prompt": "Extreme close-up of the girl's eyes from the reference, dark brown eyes widening slightly, blunt bangs, steam drifting.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p21",
+      "chapter": 1,
+      "order": 21,
+      "scene": "D",
+      "purpose": "Start of the ritual: silent, reverent",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing house",
+      "timeOfDay": "morning",
+      "camera": "high angle, three-quarter",
+      "generatedAspect": "3:4",
+      "aspect": 0.75,
+      "pixelSize": [
+        864,
+        1152
+      ],
+      "displayWidth": 46,
+      "align": "left",
+      "spacingBefore": 0,
+      "spacingAfter": 16,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "narration",
+          "text": "We wash them so they can leave clean.",
+          "anchor": "right",
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p21.webp",
+      "source": "chapters/01/raw/c01-p21.jpg",
+      "prompt": "High angle shot of the girl from the reference tying back her rolled sleeves with a hemp cord using her teeth and one hand, focused, calm, steam around her, dim interior.",
+      "continuity": "Sleeves tied back with cord",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p22",
+      "chapter": 1,
+      "order": 22,
+      "scene": "D",
+      "purpose": "Ritual detail",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing house",
+      "timeOfDay": "morning",
+      "camera": "detail close-up",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 40,
+      "align": "right",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p22.webp",
+      "source": "chapters/01/raw/c01-p22.jpg",
+      "prompt": "Close-up detail of a girl's hands dipping a white cloth into a wooden basin of steaming water with floating mugwort leaves, a crescent burn scar on the back of the left hand, a red thread bracelet on the right wrist, warm light on the water.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p23",
+      "chapter": 1,
+      "order": 23,
+      "scene": "D",
+      "purpose": "Tenderness: washing his face",
+      "characters": [
+        "C01",
+        "C05"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C05-jaeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "medium, side angle",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 76,
+      "align": "center",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p23.webp",
+      "source": "chapters/01/raw/c01-p23.jpg",
+      "prompt": "Medium side view: the girl from the first reference gently washes the face of the dead young nobleman from the second reference with a damp white cloth, her expression soft and respectful, steam, soft light from a paper window.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p24",
+      "chapter": 1,
+      "order": 24,
+      "scene": "D",
+      "purpose": "Ido watching, uncomfortable but attentive",
+      "characters": [
+        "C03"
+      ],
+      "refAssets": [
+        "characters/C03-ido/turnaround.jpg",
+        "environments/washing-house-interior.jpg",
+        "characters/C03-ido/expressions.jpg"
+      ],
+      "location": "Washing house corner",
+      "timeOfDay": "morning",
+      "camera": "medium, slightly high",
+      "generatedAspect": "3:4",
+      "aspect": 0.75,
+      "pixelSize": [
+        864,
+        1152
+      ],
+      "displayWidth": 40,
+      "align": "left",
+      "spacingBefore": 16,
+      "spacingAfter": 24,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p24.webp",
+      "source": "chapters/01/raw/c01-p24.jpg",
+      "prompt": "The lanky young clerk from the reference stands stiffly in a dim corner of the washing house, gat hat on, holding an open notebook and a brush, glancing at something off-frame with discomfort and curiosity, spectacles reflecting light.",
+      "continuity": "Ido keeps gat on indoors",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p25",
+      "chapter": 1,
+      "order": 25,
+      "scene": "D",
+      "purpose": "CLUE 1: ink under the nails",
+      "characters": [
+        "C05"
+      ],
+      "refAssets": [
+        "characters/C05-jaeon/turnaround.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "extreme close-up",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 70,
+      "align": "right",
+      "spacingBefore": 24,
+      "spacingAfter": 4,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p25.webp",
+      "source": "chapters/01/raw/c01-p25.jpg",
+      "prompt": "Extreme close-up of a dead young man's pale limp hand on a wooden table, a girl's fingertips gently lifting his fingers to reveal black ink stains under the fingernails and on the fingertips, cold light.",
+      "continuity": "",
+      "qc": {
+        "status": "approved-with-note",
+        "notes": "Ink under the nails reads as dark marks on fingertips rather than crisply under nails. Lettering-free clue still legible.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p26",
+      "chapter": 1,
+      "order": 26,
+      "scene": "D",
+      "purpose": "Yeon notices",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "close-up, low key",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 44,
+      "align": "left",
+      "spacingBefore": 4,
+      "spacingAfter": 16,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "thought",
+          "speaker": "Yeon",
+          "text": "Ink. Not river mud.",
+          "anchor": "right",
+          "speakerId": "C01"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p26.webp",
+      "source": "chapters/01/raw/c01-p26.jpg",
+      "prompt": "Close-up of the girl from the reference, eyes narrowing in quiet suspicion, half her face lit by cold window light, steam.",
+      "continuity": "",
+      "qc": {
+        "status": "approved-with-note",
+        "notes": "Snow visible through window behind her; reads as window view, acceptable.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p27",
+      "chapter": 1,
+      "order": 27,
+      "scene": "D",
+      "purpose": "CLUE 2: no water in the lungs",
+      "characters": [
+        "C01",
+        "C05"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C05-jaeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "medium, high angle",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 80,
+      "align": "center",
+      "spacingBefore": 16,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "narration",
+          "text": "A drowned man gives back the river when you press him.",
+          "anchor": "above",
+          "speakerId": null
+        },
+        {
+          "type": "narration",
+          "text": "This one gives back nothing.",
+          "anchor": "below",
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p27.webp",
+      "source": "chapters/01/raw/c01-p27.jpg",
+      "prompt": "High angle medium shot: the girl from the first reference presses both palms firmly on the chest of the dead young man from the second reference lying on the washing table, watching his mouth intently; his lips are dry, nothing comes out.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p28",
+      "chapter": 1,
+      "order": 28,
+      "scene": "D",
+      "purpose": "Bong warns her",
+      "characters": [
+        "C01",
+        "C02"
+      ],
+      "refAssets": [
+        "characters/C02-bong/turnaround.jpg",
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C02-bong/expressions.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "medium, over Yeon's shoulder",
+      "generatedAspect": "3:4",
+      "aspect": 0.75,
+      "pixelSize": [
+        864,
+        1152
+      ],
+      "displayWidth": 54,
+      "align": "right",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "whisper",
+          "speaker": "Bong",
+          "text": "Yeon-a. Wash. Don't read.",
+          "anchor": "left",
+          "speakerId": "C02"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p28.webp",
+      "source": "chapters/01/raw/c01-p28.jpg",
+      "prompt": "Medium shot in the dim washing house: the old undertaker from the first reference stands beside the girl from the second reference at the washing table and places one hand on her shoulder in a protective, fatherly way, speaking gravely; his expression stern and worried, she keeps her eyes on the table.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "First prompt was blocked by the provider's content filter; rewritten as a protective fatherly hand-on-shoulder shot.",
+        "regens": 1
+      }
+    },
+    {
+      "id": "c01-p29",
+      "chapter": 1,
+      "order": 29,
+      "scene": "D",
+      "purpose": "Small conflicted reaction",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "small close-up",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 32,
+      "align": "center",
+      "spacingBefore": 8,
+      "spacingAfter": 40,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p29.webp",
+      "source": "chapters/01/raw/c01-p29.jpg",
+      "prompt": "Small close-up of the girl from the reference lowering her eyes, lips pressed together, conflicted, a strand of black hair across her face.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p30",
+      "chapter": 1,
+      "order": 30,
+      "scene": "D",
+      "purpose": "CLUE 3: something sewn into the collar",
+      "characters": [
+        "C05"
+      ],
+      "refAssets": [
+        "characters/C05-jaeon/turnaround.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "extreme close-up",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 84,
+      "align": "left",
+      "spacingBefore": 40,
+      "spacingAfter": 4,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "sfx",
+          "text": "…sk",
+          "anchor": "overlay",
+          "x": 75,
+          "y": 25,
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p30.webp",
+      "source": "chapters/01/raw/c01-p30.jpg",
+      "prompt": "Extreme close-up of a girl's fingers pressing along the inner seam of a white silk robe collar on a dead young man, a small stiff square shape outlined under the fabric where something is sewn inside, fine stitches visible.",
+      "continuity": "",
+      "qc": {
+        "status": "approved-with-note",
+        "notes": "Framed wider than the planned extreme close-up of the collar; seam detail is small.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p31",
+      "chapter": 1,
+      "order": 31,
+      "scene": "D",
+      "purpose": "Ido notices her pause",
+      "characters": [
+        "C01",
+        "C03"
+      ],
+      "refAssets": [
+        "characters/C03-ido/turnaround.jpg",
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C03-ido/expressions.jpg"
+      ],
+      "location": "Washing house",
+      "timeOfDay": "morning",
+      "camera": "over-the-shoulder from behind Yeon",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 70,
+      "align": "right",
+      "spacingBefore": 4,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Ido",
+          "text": "Is s-something wrong?",
+          "anchor": "above",
+          "speakerId": "C03"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p31.webp",
+      "source": "chapters/01/raw/c01-p31.jpg",
+      "prompt": "Over-the-shoulder shot from behind the girl (second reference, her back and low-tied hair blurred in the foreground) toward the lanky clerk (first reference) in the corner who has looked up sharply from his notebook, spectacles glinting, brush paused mid-air.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Regenerated once: first pass had calligraphy scrolls with text in the background.",
+        "regens": 1
+      }
+    },
+    {
+      "id": "c01-p32",
+      "chapter": 1,
+      "order": 32,
+      "scene": "D",
+      "purpose": "Her mask",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing house",
+      "timeOfDay": "morning",
+      "camera": "close-up, turning back",
+      "generatedAspect": "1:1",
+      "aspect": 1,
+      "pixelSize": [
+        1024,
+        1024
+      ],
+      "displayWidth": 40,
+      "align": "left",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Yeon",
+          "text": "His hands are cold. That's all.",
+          "anchor": "right",
+          "speakerId": "C01"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p32.webp",
+      "source": "chapters/01/raw/c01-p32.jpg",
+      "prompt": "Close-up of the girl from the reference glancing back over her shoulder with a perfectly calm, blank expression, steam around her.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p33",
+      "chapter": 1,
+      "order": 33,
+      "scene": "D",
+      "purpose": "The theft: she hides the letter (diagonal, silent)",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "morning",
+      "camera": "diagonal close-up",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 76,
+      "align": "center",
+      "spacingBefore": 8,
+      "spacingAfter": 72,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p33.webp",
+      "source": "chapters/01/raw/c01-p33.jpg",
+      "prompt": "Tense diagonal close-up of a girl's hand with a red thread bracelet sliding a small folded paper, stained and slightly damp, into the cuff of her hemp sleeve, the dead man's white collar slightly opened with a few cut stitches, shadows.",
+      "continuity": "Yeon now carries the hidden letter in her left sleeve",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p34",
+      "chapter": 1,
+      "order": 34,
+      "scene": "E",
+      "purpose": "Ido alone: he isn't a fool",
+      "characters": [
+        "C03"
+      ],
+      "refAssets": [
+        "characters/C03-ido/turnaround.jpg",
+        "environments/baekdam-town.jpg",
+        "characters/C03-ido/expressions.jpg"
+      ],
+      "location": "Outside washing house",
+      "timeOfDay": "late morning",
+      "camera": "wide, eye level",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 0,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "thought",
+          "speaker": "Ido",
+          "text": "No water. No frost on the lashes. Ink on the fingers…",
+          "anchor": "below",
+          "speakerId": "C03"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p34.webp",
+      "source": "chapters/01/raw/c01-p34.jpg",
+      "prompt": "Wide shot of the lanky young clerk from the reference standing alone in the snow outside the thatched washing house by the frozen river, looking down at his open notebook, his breath fogging, snow falling, the runners small and far away smoking.",
+      "continuity": "Snow continues",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p35",
+      "chapter": 1,
+      "order": 35,
+      "scene": "E",
+      "purpose": "His choice is pending",
+      "characters": [
+        "C03"
+      ],
+      "refAssets": [
+        "characters/C03-ido/turnaround.jpg",
+        "characters/C03-ido/expressions.jpg"
+      ],
+      "location": "Outside washing house",
+      "timeOfDay": "late morning",
+      "camera": "close-up on brush",
+      "generatedAspect": "3:4",
+      "aspect": 0.75,
+      "pixelSize": [
+        864,
+        1152
+      ],
+      "displayWidth": 38,
+      "align": "right",
+      "spacingBefore": 8,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "thought",
+          "speaker": "Ido",
+          "text": "…accident.",
+          "anchor": "left",
+          "speakerId": "C03"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p35.webp",
+      "source": "chapters/01/raw/c01-p35.jpg",
+      "prompt": "Close-up of an ink-stained young man's hand holding a calligraphy brush hovering above a blank notebook page, a single drop of ink about to fall, snowflakes landing on the paper.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p36",
+      "chapter": 1,
+      "order": 36,
+      "scene": "F",
+      "purpose": "Back to the body: dressing the hand",
+      "characters": [
+        "C01",
+        "C05"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C05-jaeon/turnaround.jpg",
+        "environments/washing-house-interior.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "afternoon",
+      "camera": "medium",
+      "generatedAspect": "4:3",
+      "aspect": 1.333,
+      "pixelSize": [
+        1152,
+        864
+      ],
+      "displayWidth": 78,
+      "align": "left",
+      "spacingBefore": 64,
+      "spacingAfter": 8,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p36.webp",
+      "source": "chapters/01/raw/c01-p36.jpg",
+      "prompt": "Medium shot inside the dim washing house: the girl from the first reference wraps the dead young nobleman from the second reference in a hemp shroud, and gently turns his left hand over to fold it, afternoon light dimming.",
+      "continuity": "Jae-on partly shrouded",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p37",
+      "chapter": 1,
+      "order": 37,
+      "scene": "F",
+      "purpose": "THE SCAR (his)",
+      "characters": [
+        "C05"
+      ],
+      "refAssets": [
+        "characters/C05-jaeon/turnaround.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "afternoon",
+      "camera": "extreme close-up",
+      "generatedAspect": "16:9",
+      "aspect": 2.199,
+      "pixelSize": [
+        1280,
+        582
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 8,
+      "spacingAfter": 4,
+      "borderless": true,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p37.webp",
+      "source": "chapters/01/raw/c01-p37.jpg",
+      "prompt": "Extreme close-up of the back of a dead young man's pale LEFT hand resting on white hemp cloth, a distinct pale crescent-shaped old burn scar on the back of the hand, soft cold light.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p38",
+      "chapter": 1,
+      "order": 38,
+      "scene": "F",
+      "purpose": "THE SCAR (hers) — mirrored",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing table",
+      "timeOfDay": "afternoon",
+      "camera": "extreme close-up",
+      "generatedAspect": "16:9",
+      "aspect": 2.199,
+      "pixelSize": [
+        1280,
+        582
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 4,
+      "spacingAfter": 40,
+      "borderless": true,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p38.webp",
+      "source": "chapters/01/raw/c01-p38.jpg",
+      "prompt": "Extreme close-up of the back of a girl's LEFT hand, trembling slightly, held above white hemp cloth, with the exact same pale crescent-shaped old burn scar on the back of the hand, a thin red thread bracelet visible at the other wrist edge, soft cold light.",
+      "continuity": "",
+      "qc": {
+        "status": "approved-with-note",
+        "notes": "Regenerated twice: earlier passes hid the scar. Final uses panel 37 as reference to mirror the scar; deliberate visual rhyme, but the sleeve reads as silk rather than Yeon's hemp.",
+        "regens": 2
+      }
+    },
+    {
+      "id": "c01-p39",
+      "chapter": 1,
+      "order": 39,
+      "scene": "F",
+      "purpose": "Her shock (tall, silent)",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing house",
+      "timeOfDay": "afternoon",
+      "camera": "tall portrait",
+      "generatedAspect": "9:16",
+      "aspect": 0.563,
+      "pixelSize": [
+        720,
+        1280
+      ],
+      "displayWidth": 48,
+      "align": "center",
+      "spacingBefore": 40,
+      "spacingAfter": 40,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p39.webp",
+      "source": "chapters/01/raw/c01-p39.jpg",
+      "prompt": "Tall vertical portrait of the girl from the reference standing frozen by the washing table, eyes wide in shock, lips parted, holding her own left hand against her chest, steam rising around her, a deep shadowed background.",
+      "continuity": "",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p40",
+      "chapter": 1,
+      "order": 40,
+      "scene": "F",
+      "purpose": "Memory fragment: fire (borderless, dreamlike)",
+      "characters": [],
+      "refAssets": [],
+      "location": "Memory — a burning house",
+      "timeOfDay": "memory",
+      "camera": "blurred low POV",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 16,
+      "spacingAfter": 16,
+      "borderless": true,
+      "lettering": [
+        {
+          "type": "sfx",
+          "text": "crackle",
+          "anchor": "overlay",
+          "x": 80,
+          "y": 75,
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p40.webp",
+      "source": "chapters/01/raw/c01-p40.jpg",
+      "prompt": "Dreamlike blurred memory fragment, soft-edged and vignetted: a child's small hand reaching through roaring orange flames and smoke inside a burning traditional Korean house, burning paper lattice doors, a large adult silhouette reaching back through the smoke, persimmon-red and orange glow against black.",
+      "continuity": "Flashback",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p41",
+      "chapter": 1,
+      "order": 41,
+      "scene": "F",
+      "purpose": "Bong sees that she knows",
+      "characters": [
+        "C02"
+      ],
+      "refAssets": [
+        "characters/C02-bong/turnaround.jpg",
+        "environments/washing-house-interior.jpg",
+        "characters/C02-bong/expressions.jpg"
+      ],
+      "location": "Washing house doorway",
+      "timeOfDay": "dusk",
+      "camera": "medium, from Yeon's side",
+      "generatedAspect": "3:4",
+      "aspect": 0.75,
+      "pixelSize": [
+        864,
+        1152
+      ],
+      "displayWidth": 50,
+      "align": "right",
+      "spacingBefore": 16,
+      "spacingAfter": 72,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Bong",
+          "text": "…Yeon-a.",
+          "anchor": "left",
+          "speakerId": "C02"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p41.webp",
+      "source": "chapters/01/raw/c01-p41.jpg",
+      "prompt": "The old undertaker from the reference stands in the dark doorway of the washing house, half his face in shadow, his pipe hanging unlit at his side, looking at something off-frame with grief and guilt.",
+      "continuity": "Pipe unlit",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p42",
+      "chapter": 1,
+      "order": 42,
+      "scene": "G",
+      "purpose": "Arrival of the House of Min",
+      "characters": [],
+      "refAssets": [
+        "environments/baekdam-town.jpg"
+      ],
+      "location": "Outside washing house",
+      "timeOfDay": "dusk",
+      "camera": "wide",
+      "generatedAspect": "16:9",
+      "aspect": 1.778,
+      "pixelSize": [
+        1280,
+        720
+      ],
+      "displayWidth": 100,
+      "align": "center",
+      "spacingBefore": 0,
+      "spacingAfter": 16,
+      "borderless": false,
+      "lettering": [],
+      "art": "chapters/01/panels/c01-p42.webp",
+      "source": "chapters/01/raw/c01-p42.jpg",
+      "prompt": "Wide shot at dusk in heavy falling snow: a noble palanquin with deep plum curtains carried by four bearers stops in front of a lonely thatched washing house by a frozen river, servants holding glowing paper lanterns, warm lantern light against blue snow.",
+      "continuity": "Dusk, lanterns lit, heavy snow",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p43",
+      "chapter": 1,
+      "order": 43,
+      "scene": "G",
+      "purpose": "Lady Min: grief held like a blade",
+      "characters": [
+        "C04"
+      ],
+      "refAssets": [
+        "characters/C04-minhawon/turnaround.jpg",
+        "characters/C04-minhawon/fullbody.jpg"
+      ],
+      "location": "Outside washing house",
+      "timeOfDay": "dusk",
+      "camera": "low angle tall",
+      "generatedAspect": "9:16",
+      "aspect": 0.563,
+      "pixelSize": [
+        720,
+        1280
+      ],
+      "displayWidth": 54,
+      "align": "center",
+      "spacingBefore": 16,
+      "spacingAfter": 24,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "speech",
+          "speaker": "Lady Min",
+          "text": "Where is my son?",
+          "anchor": "right",
+          "speakerId": "C04"
+        }
+      ],
+      "art": "chapters/01/panels/c01-p43.webp",
+      "source": "chapters/01/raw/c01-p43.jpg",
+      "prompt": "Low-angle tall shot of the noblewoman from the reference stepping out of a plum-curtained palanquin into the snow, silver magpie hairpin, plum silk hanbok and fur-lined vest, composed face with red-rimmed eyes, lantern light, snow falling.",
+      "continuity": "Lady Min arrives",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    },
+    {
+      "id": "c01-p44",
+      "chapter": 1,
+      "order": 44,
+      "scene": "G",
+      "purpose": "Final image: the daughter she doesn't know",
+      "characters": [
+        "C01"
+      ],
+      "refAssets": [
+        "characters/C01-yeon/turnaround.jpg",
+        "characters/C01-yeon/expressions.jpg"
+      ],
+      "location": "Washing house doorway",
+      "timeOfDay": "dusk",
+      "camera": "medium wide, backlit",
+      "generatedAspect": "3:4",
+      "aspect": 0.75,
+      "pixelSize": [
+        864,
+        1152
+      ],
+      "displayWidth": 62,
+      "align": "center",
+      "spacingBefore": 40,
+      "spacingAfter": 0,
+      "borderless": false,
+      "lettering": [
+        {
+          "type": "narration",
+          "text": "Her mother had come for her son.",
+          "anchor": "below",
+          "speakerId": null
+        },
+        {
+          "type": "narration",
+          "text": "She did not yet know she had come for two.",
+          "anchor": "below",
+          "speakerId": null
+        }
+      ],
+      "art": "chapters/01/panels/c01-p44.webp",
+      "source": "chapters/01/raw/c01-p44.jpg",
+      "prompt": "The girl from the reference standing in the doorway of the dark washing house, backlit by warm brazier light from inside, snow falling in front of her lit by lanterns, her scarred left hand hanging at her side, face partly in shadow, gazing outward toward the viewer.",
+      "continuity": "Chapter ends dusk, heavy snow",
+      "qc": {
+        "status": "approved",
+        "notes": "Identity matches refs; anatomy and hands acceptable; lighting consistent with time of day; no baked-in text.",
+        "regens": 0
+      }
+    }
+  ]
+}

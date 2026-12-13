@@ -1,0 +1,82 @@
+{
+  "series": "The Quiet Hands",
+  "lastUpdatedAfterChapter": 1,
+  "world": {
+    "date": "Day 1, deep winter",
+    "endTime": "dusk",
+    "weather": "heavy snowfall from midday; river frozen solid",
+    "location": "Baekdam washing house"
+  },
+  "characters": {
+    "C01": {
+      "name": "Yeon",
+      "outfit": "off-white hemp work hanbok, sleeves rolled and cord-tied, grey apron",
+      "injuries": [
+        "old crescent burn scar, left hand"
+      ],
+      "carrying": [
+        "Jae-on's letter in left sleeve"
+      ],
+      "emotional": "shaken; suspects murder; has realized the matching scar",
+      "location": "washing house doorway",
+      "knows": "see bible/knowledge.md"
+    },
+    "C02": {
+      "name": "Bong",
+      "outfit": "indigo work coat, black sash",
+      "injuries": [
+        "old burn: left eye blind and milky",
+        "missing right ring fingertip"
+      ],
+      "carrying": [
+        "pipe (unlit since the reveal)"
+      ],
+      "emotional": "fear and guilt; knows she saw the scar",
+      "location": "washing house"
+    },
+    "C03": {
+      "name": "Ido",
+      "outfit": "pale-blue robe, black gat, spectacles",
+      "injuries": [],
+      "carrying": [
+        "notebook",
+        "brush case"
+      ],
+      "emotional": "troubled; has not yet written his conclusion",
+      "location": "outside washing house, then gone with runners"
+    },
+    "C04": {
+      "name": "Lady Min",
+      "outfit": "plum silk hanbok, grey fur-lined vest, silver magpie pin",
+      "injuries": [],
+      "emotional": "composed grief, red-rimmed eyes",
+      "location": "arriving at washing house by palanquin"
+    },
+    "C05": {
+      "name": "Jae-on",
+      "state": "deceased; washed and partly shrouded on the washing table; inner collar seam cut open",
+      "details": [
+        "wet hair loosened, jade pin askew",
+        "ink under nails",
+        "crescent scar on left hand"
+      ]
+    },
+    "C07": {
+      "name": "Dok-gu",
+      "outfit": "black runner uniform, red-tasseled hat",
+      "location": "left with the runners"
+    }
+  },
+  "objects": {
+    "letter": "Yeon's left sleeve, unread",
+    "jadePin": "on Jae-on's head",
+    "ledgerCopy": "hidden under the third stone of Lord Min's grave (unknown to all living characters except Heo's suspicion)"
+  },
+  "openThreads": [
+    "Jae-on's killer",
+    "letter contents",
+    "shared scar",
+    "Bong's past",
+    "Ido's report"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "title": "The Quiet Hands",
+  "korean": "고요한 손",
+  "studio": "TachiAI",
+  "tagline": "She washes the dead. Tonight, the dead brought her a letter.",
+  "synopsis": [
+    "Baekdam, the winter the river froze to the bottom. Yeon is the corpse-washer's girl: the one everyone needs and no one will touch.",
+    "When the magistrate's men bring her the body of the town patron's only son, drowned through the ice, her hands tell her what the officials won't. There is no river in his lungs, there is ink under his nails, and there is a letter sewn into his collar.",
+    "Then she turns his left hand over and finds her own scar."
+  ],
+  "genres": [
+    "Historical",
+    "Mystery",
+    "Drama"
+  ],
+  "cover": "cover/cover.webp",
+  "characters": [
+    {
+      "id": "C01",
+      "name": "Yeon",
+      "role": "The corpse-washer's girl",
+      "img": "characters/C01-yeon/fullbody.webp"
+    },
+    {
+      "id": "C02",
+      "name": "Old Bong",
+      "role": "The undertaker who raised her",
+      "img": "characters/C02-bong/fullbody.webp"
+    },
+    {
+      "id": "C03",
+      "name": "Gang Ido",
+      "role": "A clerk who writes things down",
+      "img": "characters/C03-ido/fullbody.webp"
+    },
+    {
+      "id": "C04",
+      "name": "Lady Min",
+      "role": "The grieving patron",
+      "img": "characters/C04-minhawon/fullbody.webp"
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "The Washing House",
+      "status": "published",
+      "panels": "chapters/01/panels.json"
+    },
+    {
+      "n": 2,
+      "title": "Ink Runs",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 3,
+      "title": "The Man With the Burned Eye",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 4,
+      "title": "The Charity Granary",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 5,
+      "title": "The Third Stone",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 6,
+      "title": "What Bong Did",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 7,
+      "title": "The Unclean Witness",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 8,
+      "title": "The Other Fire",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 9,
+      "title": "Two Hands",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 10,
+      "title": "The Beggar at the Ferry",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 11,
+      "title": "The Quiet Hands",
+      "status": "coming-soon",
+      "panels": null
+    },
+    {
+      "n": 12,
+      "title": "Clean",
+      "status": "coming-soon",
+      "panels": null
+    }
+  ]
+}

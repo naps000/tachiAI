@@ -1,0 +1,7 @@
+chapters/*/raw
+**/*.jpg
+scripts
+production
+bible
+art-direction
+storyboards
